@@ -22,8 +22,6 @@ De Bus Vertrektijden-integratie voor Home Assistant bestaat uit twee delen: de *
    <img width="700" height="262" alt="i4" src="https://github.com/user-attachments/assets/e0d01851-0e4f-458e-988d-dc9eeef9293c" />
 
 ## Installatie card
-1. Voeg de repository `https://github.com/kerstenremco/busvertrektijden-ha-card/` toe als **Custom repository** onder HACS, met als type **Dashboard**.
-
 1. Zoek binnen HACS naar **Bus Vertrektijden Card** en download de card.  
 
    <img width="700" height="421" alt="i5" src="https://github.com/user-attachments/assets/64bf14d7-f6e0-4267-babf-bfa343db63e1" />
