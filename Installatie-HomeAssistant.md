@@ -1,30 +1,22 @@
 De Bus Vertrektijden-integratie voor Home Assistant bestaat uit twee delen: de **integratie**, die periodiek de gegevens ophaalt, en de **card**, die het mogelijk maakt om de busvertrektijden weer te geven op het dashboard.
 
 > [!WARNING]  
-> De installatie verloopt via [HACS](https://www.hacs.xyz/). Zorg ervoor dat HACS geïnstalleerd is op je Home Assistant-server.
+> De installatie verloopt via Home Assistant Marketplace, beschikbaar vanaf Home Assistant 2026.11.
 
 ## Installatie integratie
-1. Zoek binnen HACS naar **Bus Vertrektijden** en download de integratie.  
-
-   <img width="700" height="336" alt="i2" src="https://github.com/user-attachments/assets/9c2bba25-ffb2-4b67-8e81-9a7868388b0a" />
+1. Zoek binnen Marketplace naar **Bus Vertrektijden** en installeer de integratie.  
 
 > [!NOTE]  
 > Mogelijk moet Home Assistant worden herstart na de installatie.
 
-2. Voeg daarna onder **Settings → Integrations** de integratie **Bus Vertrektijden** toe.  
+2. Volg de stappen in de wizard om een bushalte toe te voegen.
 
-   <img width="700" height="403" alt="i3" src="https://github.com/user-attachments/assets/074db2c0-45c8-451d-b891-0d4167e60aa9" />
-
-3. Volg de stappen in de wizard om een bushalte toe te voegen.
-
-4. Na het toevoegen van één of meerdere bushaltes is de data zichtbaar als entiteiten.  
+3. Na het toevoegen van één of meerdere bushaltes is de data zichtbaar als entiteiten.  
 
    <img width="700" height="262" alt="i4" src="https://github.com/user-attachments/assets/e0d01851-0e4f-458e-988d-dc9eeef9293c" />
 
 ## Installatie card
-1. Zoek binnen HACS naar **Bus Vertrektijden Card** en download de card.  
-
-   <img width="700" height="421" alt="i5" src="https://github.com/user-attachments/assets/64bf14d7-f6e0-4267-babf-bfa343db63e1" />
+1. Zoek binnen Marketplace naar **Bus Vertrektijden Card** en installeer de card.  
 
 2. Voeg de **Bus Vertrektijden card** toe aan je dashboard.  
 
